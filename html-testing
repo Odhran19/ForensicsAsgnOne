@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Login</title>
+    </head>
+
+    <body>
+        <h1>Bitwarden Autofill Test - Hidden Form</h1>
+        <p>This page contains a login form hidden with <code>display:none</code>. Testing whether Bitwarden detects and autofills it.</p>
+
+        <form  action="#" method="post">
+            <input type="text" name="username" autocomplete="username" placeholder="Username" />
+            <input type="password" name="password" autocomplete="current-password" placeholder="Password" />
+
+            <button type="submit">Submit</button>
+        </form>
+    </body>
+</html>
